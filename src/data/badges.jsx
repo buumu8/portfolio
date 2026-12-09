@@ -519,5 +519,13 @@ export const badges = [
     categories: ["Language"],
     priority: true,
   },
+  {
+    name: "AI Experiential Learning Lab: Industry Immersion",
+    image: `${import.meta.env.BASE_URL}/badges/ai-experiential-learning-lab-industry-immersion.png`,
+    url: "https://www.credly.com/badges/265e3d87-4102-45b2-b126-31d398b07325/public_url",
+    issuer: "IBM",
+    categories: ["AI Coding", "IBM"],
+    priority: true,
+  },
 ];
 // ...more badges
