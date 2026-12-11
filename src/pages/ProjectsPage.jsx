@@ -31,6 +31,15 @@ function ProjectsPage() {
         href: "https://github.com/buumu8/clearbid",
       },
       {
+        id: "crypto_design_project",
+        name: "Quantum-Safe Mobile Banking Architecture with AI- Driven Intrusion Detection",
+        description:
+          "Design a security centric system on the AI-Driven Intrusion Detection for PQC Networks scenario",
+        image: `${import.meta.env.BASE_URL}/images/crypto.png`,
+        tags: ["Cryptanalysis", "Security Design", "Applied Cryptography"],
+        href: "https://drive.google.com/file/d/17Y3EwymFuMjjz8Rg6UmlYf8GNXSBjKUA/view?usp=sharing",
+      },
+      {
         id: "pentest_reports",
         name: "Penetration Test Report",
         description:
